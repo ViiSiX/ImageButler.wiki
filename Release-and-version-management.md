@@ -8,6 +8,7 @@
 
 ### Release checklist
 - Ensure that the release source code passed all the tests
+- Pylint check should return more than 9.0/10
 - Update version number in `imagebutler/__init__.py`
 - Ensure all necessary dependencies are list in `setup.py` file
 - Update release note in `HISTORY.rst` file
