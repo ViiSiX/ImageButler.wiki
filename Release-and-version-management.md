@@ -6,7 +6,13 @@
 * **R/x.x.x** (for example: _0.0.3_): branches for the sub release versions. Develop branches should be merged into these kind of branches. Sub release branches will be deleted at the end of the sub release.
 * **D/x.x.x/{issue_number}*_{suffix}***: every develop branches should be indicated to one issue. Suffix should be added if you want to test with 3rd services (ex: Travis). _Develop branches should only be created at your forked repos._
 
-### Release checklist
+### Commits
+* Every commits should have follow the following format (except merge commits)
+```
+[R/{milestone_version}/#{issue_number}] commit's contents
+```
+
+## Release checklist
 - Ensure that the release source code passed all the tests
 - Pylint check should return more than 9.0/10
 - Update version number in `imagebutler/__init__.py`
